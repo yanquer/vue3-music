@@ -37,8 +37,21 @@ const {song, songUrl} = toRefs(usePlayerStore())
 .player-song {
   .badge {
     .el-badge__content {
-      @apply scale-75 left-1 bg-stone-100 text-slate-500 bg-opacity-80 right-auto;
-      @apply dark:bg-stone-900;
+      right: auto;
+      left: 0.25rem;
+      transform: scale(0.75);
+      background-color: rgb(245 245 244 / 0.8);
+      color: #64748b;
+    }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .player-song {
+    .badge {
+      .el-badge__content {
+        background-color: #1c1917;
+      }
     }
   }
 }

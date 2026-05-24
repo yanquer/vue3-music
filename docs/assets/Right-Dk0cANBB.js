@@ -1,0 +1,1 @@
+import{cr as e}from"./index-1LStDAWG.js";import{n as t}from"./IconPark-BKVuEatn.js";var n=t(`right`,!0,function(t){return e(`svg`,{width:t.size,height:t.size,viewBox:`0 0 48 48`,fill:`none`},[e(`path`,{d:`M19 12L31 24L19 36`,stroke:t.colors[0],"stroke-width":t.strokeWidth,"stroke-linecap":t.strokeLinecap,"stroke-linejoin":t.strokeLinejoin},null)])});export{n as t};

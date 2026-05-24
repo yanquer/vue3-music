@@ -8,8 +8,7 @@ const KEYS = {
     volume: 'PLAYER-VOLUME'
 }
 
-export const usePlayerStore = defineStore({
-    id: "player",
+export const usePlayerStore = defineStore("player", {
     state: () => ({
         audio: new Audio(),
         loopType: 0,//循环模式 0 单曲循环 1 列表循环 2随机播放
@@ -29,14 +28,15 @@ export const usePlayerStore = defineStore({
         duration: 0,//总播放时长
     }),
     getters: {
-        playListCount: state => {
+        playListCount: (state): number => {
             return state.playList.length;
         },
-        thisIndex: state => {
+        thisIndex: (state): number => {
             return state.playList.findIndex(song => song.id === state.id);
         },
         nextSong(state): Song {
-            const {thisIndex, playListCount} = this
+            const thisIndex = this.thisIndex
+            const playListCount = this.playListCount
             if (thisIndex === playListCount - 1) {
                 return state.playList.first();
             } else {
@@ -45,7 +45,7 @@ export const usePlayerStore = defineStore({
             }
         },
         prevSong(state): Song {
-            const {thisIndex} = this
+            const thisIndex = this.thisIndex
             if (thisIndex === 0) {
                 return state.playList.last();
             } else {
@@ -216,7 +216,7 @@ export const usePlayerStore = defineStore({
 
 
 export const userPlayerInit = () => {
-    let timer: NodeJS.Timer;
+    let timer: ReturnType<typeof setInterval>;
     const {init, interval, playEnd} = usePlayerStore()
 
     const {ended} = storeToRefs(usePlayerStore())

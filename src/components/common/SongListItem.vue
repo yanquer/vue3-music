@@ -67,15 +67,24 @@ const {id} = storeToRefs(usePlayerStore())
 
 <style lang="scss" scoped>
 .song-item {
-  @apply py-2.5 pl-0.5;
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+  padding-left: 0.125rem;
+
   &:hover {
     .icon-action {
-      @apply inline-block;
+      display: inline-block;
     }
   }
 }
 
 .playing {
-  @apply bg-emerald-50 dark:bg-stone-800;
+  background-color: #ecfdf5;
+}
+
+@media (prefers-color-scheme: dark) {
+  .playing {
+    background-color: #292524;
+  }
 }
 </style>

@@ -28,7 +28,7 @@ const {menus, currentMenu, onTabClick} = useMusicMenu()
     height: 0;
   }
   .el-tabs__header{
-    @apply m-0;
+    margin: 0;
   }
 }
 

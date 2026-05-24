@@ -155,6 +155,8 @@ const options: {
 
 <style lang="scss" scoped>
 .active {
-  @apply bg-emerald-400 text-white rounded;
+  border-radius: 0.25rem;
+  background-color: #34d399;
+  color: #fff;
 }
 </style>

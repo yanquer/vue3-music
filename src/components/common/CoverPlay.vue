@@ -34,26 +34,53 @@ defineProps<{
 
 <style lang="scss">
 .cover-play-image {
-  @apply rounded-lg cursor-pointer transition-all relative overflow-hidden;
-  @apply hover:-translate-y-1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition-property: all;
+  transition-duration: 150ms;
+
+  &:hover {
+    transform: translateY(-0.25rem);
+  }
+
   .mask {
-    @apply absolute inset-0 bg-black bg-opacity-0 transition-all duration-500;
+    position: absolute;
+    inset: 0;
+    background-color: rgb(0 0 0 / 0);
+    transition-property: all;
+    transition-duration: 500ms;
   }
 
   .play-count {
-    @apply absolute bottom-1 right-1 text-white text-xs bg-black bg-opacity-80 pl-2 pr-2 rounded-full pt-0.5 pb-0.5 flex items-center transition-all scale-90;
+    position: absolute;
+    right: 0.25rem;
+    bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    border-radius: 9999px;
+    background-color: rgb(0 0 0 / 0.8);
+    padding: 0.125rem 0.5rem;
+    color: #fff;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    transition-property: all;
+    transition-duration: 150ms;
+    transform: scale(0.9);
   }
 
   &:hover {
     .mask {
-      @apply bg-opacity-50;
+      background-color: rgb(0 0 0 / 0.5);
+
       .play-icon {
-        @apply opacity-100;
+        opacity: 1;
       }
     }
 
     .play-count {
-      @apply opacity-0;
+      opacity: 0;
     }
   }
 }

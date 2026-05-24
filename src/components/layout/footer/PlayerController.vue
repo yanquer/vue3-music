@@ -27,10 +27,3 @@ import {usePlayerStore} from "@/stores/player";
 const {toggleLoop, loopType, next,prev, togglePlay, isPause} = toRefs(usePlayerStore())
 
 </script>
-
-
-<style lang="scss">
-.controller-icon {
-  @apply hover:text-emerald-400 cursor-pointer transition-colors;
-}
-</style>

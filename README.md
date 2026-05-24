@@ -15,11 +15,13 @@
 
 ## 本地安装
 
+需要 Node.js >= 22.13.0，并使用 pnpm 11。
+
 ```
 git clone https://github.com/SmallRuralDog/vue3-music.git
 cd vue3-music
-yarn
-yarn run dev
+pnpm install
+pnpm dev
 ```
 
 ## 网易云音乐API

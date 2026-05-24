@@ -43,14 +43,31 @@ const changeThemeMode = () => {
 </script>
 <style lang="scss" scoped>
 .search {
-  @apply text-xs;
+  font-size: 0.75rem;
+  line-height: 1rem;
+
   :deep(.el-input__inner) {
-    @apply rounded-full text-xs bg-slate-100 dark:bg-stone-900;
+    border-radius: 9999px;
+    background-color: #f1f5f9;
+    font-size: 0.75rem;
+    line-height: 1rem;
   }
 }
 
 .icon-button {
-  @apply p-2 cursor-pointer;
-  @apply hover:text-emerald-400 ;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.icon-button:hover {
+  color: #34d399;
+}
+
+@media (prefers-color-scheme: dark) {
+  .search {
+    :deep(.el-input__inner) {
+      background-color: #1c1917;
+    }
+  }
 }
 </style>

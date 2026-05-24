@@ -29,14 +29,28 @@ const {menus, currentKey, click} = useMenu()
 
 <style lang="scss" scoped>
 .menu-title {
-  @apply text-xs pl-4 pr-4 pb-2;
+  padding-right: 1rem;
+  padding-bottom: 0.5rem;
+  padding-left: 1rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
 }
 
 .menu-item {
-  @apply text-sm pl-4 pr-4 pt-1.5 pb-1.5 rounded cursor-pointer transition-colors flex items-center;
+  display: flex;
+  align-items: center;
+  border-radius: 0.25rem;
+  padding: 0.375rem 1rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-duration: 150ms;
 }
 
 .active {
-  @apply bg-gradient-to-r from-teal-400 to-emerald-400 text-slate-50 cursor-default;
+  background-image: linear-gradient(to right, #2dd4bf, #34d399);
+  color: #f8fafc;
+  cursor: default;
 }
 </style>

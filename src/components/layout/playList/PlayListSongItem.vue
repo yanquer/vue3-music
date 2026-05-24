@@ -35,6 +35,8 @@ defineProps<{
 </script>
 <style lang="scss" scoped>
 .active {
-  @apply border-l-2 border-l-emerald-400 text-emerald-400;
+  border-left-width: 2px;
+  border-left-color: #34d399;
+  color: #34d399;
 }
 </style>

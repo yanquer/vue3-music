@@ -58,7 +58,7 @@ onMounted(getData)
   }
 
   .el-tabs__header {
-    @apply m-0;
+    margin: 0;
   }
 }
 </style>
